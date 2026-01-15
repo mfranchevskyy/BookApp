@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back01">
+
+    <!-- Back Button -->
+    <ImageView
+        android:id="@+id/backBtn"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_margin="16dp"
+        android:padding="10dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:background="@drawable/back_button_background"
+        android:src="@drawable/ic_back_white" />
+
+    <!-- Main ScrollView -->
+    <ScrollView
+        android:id="@+id/mainScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/backBtn"
+        android:fillViewport="true">
+
+        <!-- Content Container -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Book Details -->
+            <LinearLayout
+                android:id="@+id/bookDetailsContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+
+                <!-- Book Thumbnail -->
+                <ImageView
+                    android:id="@+id/bookThumbnail"
+                    android:layout_width="220dp"
+                    android:layout_height="300dp"
+                    android:scaleType="centerCrop"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- Percentage -->
+                <TextView
+                    android:id="@+id/progressText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="4dp"
+                    android:textColor="@color/text_primary" />
+
+                <!-- Progress Bar -->
+                <ProgressBar
+                    android:id="@+id/progressBar"
+                    android:layout_width="250dp"
+                    android:layout_height="8dp"
+                    android:progress="0"
+                    android:max="100"
+                    android:layout_marginBottom="8dp"
+                    android:indeterminateOnly="false"
+                    android:progressDrawable="@drawable/progress_bar" />
+
+                <!-- Remaining Time -->
+                <TextView
+                    android:id="@+id/remainingTimeText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="14sp"
+                    android:textColor="@color/text_primary"
+                    android:background="@color/overlay_background"
+                    android:padding="4dp" />
+            </LinearLayout>
+
+            <!-- Start/Stop Button and Clock -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/startStopButton"
+                    android:layout_width="100dp"
+                    android:layout_height="110dp"
+                    app:cornerRadius="50dp"
+                    android:text="Start"
+                    android:textColor="@color/text_primary"
+                    app:strokeColor="@android:color/white"
+                    app:strokeWidth="5dp"
+                    android:backgroundTint="@color/buttonNormal"
+                    android:layout_centerHorizontal="true" />
+
+                <TextView
+                    android:id="@+id/readingClock"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_toEndOf="@id/startStopButton"
+                    android:layout_marginStart="16dp"
+                    android:layout_centerVertical="true"
+                    android:text="00:00:00"
+                    android:textSize="18sp"
+                    android:textColor="@color/text_primary"
+                    android:background="@color/overlay_background"
+                    android:padding="8dp" />
+            </RelativeLayout>
+
+            <!-- Rating Slider -->
+            <SeekBar
+                android:id="@+id/ratingSlider"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_centerHorizontal="true"
+                android:max="5"
+                android:progress="0"
+                android:visibility="gone"
+                android:thumbTint="@color/buttonNormal"
+                android:progressTint="@color/progressForeground" />
+
+            <!-- Rating Display -->
+            <TextView
+                android:id="@+id/ratingDisplay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="8dp"
+                android:padding="4dp"
+                android:background="@drawable/rounded_corner_background"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:visibility="gone"
+                android:drawableStart="@drawable/ic_star_gray"
+                android:drawablePadding="4dp" />
+
+
+            <!-- Reading Sessions -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="16dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/overlay_background">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp"
+                    android:background="@drawable/rounded_corner_background">
+
+                    <!-- Header and Selector Buttons -->
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp">
+
+                        <!-- Header Text -->
+                        <TextView
+                            android:id="@+id/readingSessionsHeader"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Reading Sessions"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/text_primary"
+                            android:layout_alignParentStart="true"
+                            android:layout_centerVertical="true" />
+
+                        <!-- Selector Buttons -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:orientation="horizontal"
+                            android:gravity="end">
+
+                            <!-- Hourglass Button -->
+                            <ImageButton
+                                android:id="@+id/hourglassButton"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:background="@drawable/button_selector"
+                                android:src="@drawable/ic_hourglass_gray"
+                                android:contentDescription="View Reading Sessions"
+                                android:padding="8dp"
+                                android:layout_marginEnd="8dp"
+                                android:layout_marginStart="4dp"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:clickable="true"
+                                app:tint="@color/text_primary" />
+
+                            <!-- Notepad Button -->
+                            <ImageButton
+                                android:id="@+id/notepadButton"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:background="@drawable/button_selector"
+                                android:src="@drawable/ic_notepad_gray"
+                                android:contentDescription="View Notes"
+                                android:padding="8dp"
+                                android:layout_marginStart="8dp"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:clickable="true"
+                                app:tint="@color/text_primary" />
+
+                        </LinearLayout>
+                    </RelativeLayout>
+
+                    <!-- Content Block -->
+                    <FrameLayout
+                        android:id="@+id/contentSwitcher"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <!-- Reading Sessions List -->
+                        <ScrollView
+                            android:id="@+id/readingSessionsContainer"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:visibility="visible">
+
+                            <LinearLayout
+                                android:id="@+id/sessionList"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical" />
+                        </ScrollView>
+
+                        <!-- Notes Input -->
+                        <!-- Notes Input -->
+                        <EditText
+                            android:id="@+id/notesInput"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="Write your notes here..."
+                            android:padding="8dp"
+                            android:textSize="16sp"
+                            android:textColor="@color/text_primary"
+                            android:background="@drawable/notes_input_background"
+                            android:visibility="gone" />
+
+                    </FrameLayout>
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

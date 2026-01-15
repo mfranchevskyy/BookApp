@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="8dp"
+    android:background="@drawable/rounded_corner_background">
+
+    <!-- Session Date -->
+    <TextView
+        android:id="@+id/dateText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Date"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true" />
+
+    <!-- Total Pages Read -->
+    <TextView
+        android:id="@+id/pagesReadText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pages Read"
+        android:textSize="14sp"
+        android:textColor="@color/text_primary"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentTop="true" />
+
+    <!-- Percentage and Graph Row -->
+    <LinearLayout
+        android:id="@+id/percentageAndGraphRow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/dateText"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <!-- Percentage of Book Finished -->
+        <TextView
+            android:id="@+id/percentageText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Percentage Finished"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary" />
+
+        <!-- Speed Graph -->
+        <ImageView
+            android:id="@+id/speedGraph"
+            android:layout_width="40dp"
+            android:layout_height="20dp"
+            android:contentDescription="Speed Graph"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+    <!-- Time and Speed Row -->
+    <LinearLayout
+        android:id="@+id/timeAndSpeedRow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/percentageAndGraphRow"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <!-- Session Time -->
+        <TextView
+            android:id="@+id/sessionTimeText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Session Time"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary" />
+
+        <!-- Reading Speed -->
+        <TextView
+            android:id="@+id/speedText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Speed"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+</RelativeLayout>

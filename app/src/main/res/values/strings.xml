@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Book App Test</string>
+    <string name="new_user_signup">New user? <b>Sign Up!</b></string>
+</resources>

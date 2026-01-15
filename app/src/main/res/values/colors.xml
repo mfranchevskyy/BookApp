@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#121212</color> <!-- Dark background -->
+    <color name="toolbar_background">#1F1F1F</color> <!-- Slightly lighter than background -->
+    <color name="text_primary">#FFFFFF</color> <!-- White text -->
+    <color name="text_secondary">#B3B3B3</color> <!-- Light gray text -->
+    <color name="button_background">#333333</color> <!-- Dark button background -->
+    <color name="button_selected">#2A2A2A</color> <!-- Darker button background for selected -->
+    <color name="button_normal">#333333</color> <!-- Same as button_background for normal -->
+    <color name="ripple_color">#800080</color> <!-- Semi-transparent purple -->
+    <color name="ripple_mask_color">#320064</color> <!-- A darker shade for the mask -->
+    <color name="overlay_background">#80000000</color> <!-- Black with 75% opacity -->
+    <color name="progressBackground">#DDDDDD</color> <!-- Gray progress color -->
+    <color name="progressForeground">#800080</color> <!-- Accent progress color -->
+    <color name="buttonNormal">#800080</color> <!-- Accent button color -->
+    <color name="buttonPressed">#320064</color> <!-- Darker shade of button color -->
+</resources>
+
+

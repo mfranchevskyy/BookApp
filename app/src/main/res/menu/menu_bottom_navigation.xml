@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/nav_collections"
+        android:icon="@drawable/ic_collection_gray"
+        android:title="Collections"
+        android:background="@drawable/ripple_effect" />
+
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@drawable/ic_person_gray"
+        android:title="Dashboard"
+        android:background="@drawable/ripple_effect" />
+
+    <item
+        android:id="@+id/nav_search"
+        android:icon="@drawable/ic_search_gray"
+        android:title="Search"
+        android:background="@drawable/ripple_effect" />
+
+</menu>
